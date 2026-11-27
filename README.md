@@ -1,4 +1,4 @@
-# 5 Minutes (5 دقائق)
+# الحب اعمى
 
 > A short AI-generated film about the small moments we postpone, and the ones we never get back.
 
@@ -6,7 +6,7 @@
 
 ## 1. Project Name
 
-**5 Minutes (5 دقائق)**: an AI-generated short drama film (approx. 6:45), produced with **Google Flow**.
+**الحب اعمى)**: an AI-generated short drama film (approx. 6:45), produced with **Google Flow**.
 
 ---
 
