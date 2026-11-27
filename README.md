@@ -116,9 +116,9 @@ Outside on the street, his phone rings again with a call from work. A little boy
 | Script Revisions | Notes and changes on the screenplay | *TBA* |
 | Storyboard | Complete storyboard for all scenes | *TBA* |
 | Character Sheets | Character descriptions and reference prompts | *TBA* |
-| Flow Prompts | Full Google Flow prompts for all clips | *TBA* |
 | Character & Location References | Approved reference images | *TBA* |
 | Generated Clips | Approved video clips per scene | *TBA* |
 | Final Film | Final edited film | *TBA* |
 | Presentation | Project presentation | *TBA* |
-
+final progect link:
+| https://drive.google.com/drive/folders/1KAmGvQKEupFg8tgG3bDtKJyOPoo_ASii?usp=drive_linkFlow Prompts | Full Google Flow prompts for all clips | *TBA* |
